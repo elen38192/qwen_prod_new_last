@@ -1,0 +1,58 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+.idea/
+xcuserdata/
+*.xcworkspace
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata
+!*.xcodeproj/xcshareddata/*
+!*.xcworkspace/contents.xcworkspacedata
+
+# Swift Package Manager
+Packages/
+.swiftpm/
+.build/
+
+# Carthage
+Carthage/Build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.xcscmblueprint
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/report.html
+
+# Archives
+*.xcarchive
+
+# SwiftPM binaries
+*.swiftmodule
+*.swiftdoc
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# App specific
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Provisioning profiles
+*.mobileprovision
+*.provisionprofile
+
+# Symbolication
+*.bcsymbolmap
+
+# Environment variables
+.env

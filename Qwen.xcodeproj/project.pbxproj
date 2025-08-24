@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AC04CAE02E5B27AF0021BCE3 /* FooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CADF2E5B27AF0021BCE3 /* FooterView.swift */; };
+		AC158FA42E5AE98A00BA6075 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AC158FA32E5AE98A00BA6075 /* Launch Screen.storyboard */; };
+		AC158FA72E5AEA0800BA6075 /* SuperwallKit in Frameworks */ = {isa = PBXBuildFile; productRef = AC158FA62E5AEA0800BA6075 /* SuperwallKit */; };
+		AC158FB72E5AEC2100BA6075 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FAF2E5AEC2100BA6075 /* MainView.swift */; };
+		AC158FB82E5AEC2100BA6075 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FB12E5AEC2100BA6075 /* OnboardingView.swift */; };
+		AC158FB92E5AEC2100BA6075 /* QwenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FB52E5AEC2100BA6075 /* QwenApp.swift */; };
+		AC158FBA2E5AEC2100BA6075 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AC158FB42E5AEC2100BA6075 /* Assets.xcassets */; };
+		AC158FBD2E5AEF0100BA6075 /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FBC2E5AEF0100BA6075 /* MainViewModel.swift */; };
+		AC158FC02E5AEF8300BA6075 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FBF2E5AEF8300BA6075 /* Constants.swift */; };
+		AC158FC32E5AF12D00BA6075 /* SafeAreaInsetsKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FC22E5AF12D00BA6075 /* SafeAreaInsetsKey.swift */; };
+		AC158FC82E5B198300BA6075 /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FC72E5B198300BA6075 /* HeaderView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AC04CADF2E5B27AF0021BCE3 /* FooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FooterView.swift; sourceTree = "<group>"; };
+		AC158F572E5AE94100BA6075 /* Qwen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Qwen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC158FA32E5AE98A00BA6075 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		AC158FAF2E5AEC2100BA6075 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		AC158FB12E5AEC2100BA6075 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		AC158FB42E5AEC2100BA6075 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AC158FB52E5AEC2100BA6075 /* QwenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenApp.swift; sourceTree = "<group>"; };
+		AC158FBB2E5AEC9A00BA6075 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AC158FBC2E5AEF0100BA6075 /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		AC158FBF2E5AEF8300BA6075 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		AC158FC22E5AF12D00BA6075 /* SafeAreaInsetsKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeAreaInsetsKey.swift; sourceTree = "<group>"; };
+		AC158FC72E5B198300BA6075 /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC158F542E5AE94100BA6075 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC158FA72E5AEA0800BA6075 /* SuperwallKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC158F4E2E5AE94100BA6075 = {
+			isa = PBXGroup;
+			children = (
+				AC158FA32E5AE98A00BA6075 /* Launch Screen.storyboard */,
+				AC158FB62E5AEC2100BA6075 /* Qwen */,
+				AC158F582E5AE94100BA6075 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC158F582E5AE94100BA6075 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC158F572E5AE94100BA6075 /* Qwen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AC158FB02E5AEC2100BA6075 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FC62E5B197C00BA6075 /* Subviews */,
+				AC158FAF2E5AEC2100BA6075 /* MainView.swift */,
+				AC158FBC2E5AEF0100BA6075 /* MainViewModel.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		AC158FB22E5AEC2100BA6075 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FB12E5AEC2100BA6075 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AC158FB32E5AEC2100BA6075 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FB02E5AEC2100BA6075 /* Main */,
+				AC158FB22E5AEC2100BA6075 /* Onboarding */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		AC158FB62E5AEC2100BA6075 /* Qwen */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FC52E5AF15B00BA6075 /* Assets */,
+				AC158FC42E5AF14B00BA6075 /* Core */,
+				AC158FC12E5AF12600BA6075 /* Extensions */,
+				AC158FB32E5AEC2100BA6075 /* Features */,
+				AC158FBB2E5AEC9A00BA6075 /* Info.plist */,
+				AC158FB52E5AEC2100BA6075 /* QwenApp.swift */,
+			);
+			path = Qwen;
+			sourceTree = "<group>";
+		};
+		AC158FBE2E5AEF7200BA6075 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FBF2E5AEF8300BA6075 /* Constants.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		AC158FC12E5AF12600BA6075 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FC22E5AF12D00BA6075 /* SafeAreaInsetsKey.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		AC158FC42E5AF14B00BA6075 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FBE2E5AEF7200BA6075 /* Utils */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		AC158FC52E5AF15B00BA6075 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				AC158FB42E5AEC2100BA6075 /* Assets.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		AC158FC62E5B197C00BA6075 /* Subviews */ = {
+			isa = PBXGroup;
+			children = (
+				AC04CADF2E5B27AF0021BCE3 /* FooterView.swift */,
+				AC158FC72E5B198300BA6075 /* HeaderView.swift */,
+			);
+			path = Subviews;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC158F562E5AE94100BA6075 /* Qwen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC158F652E5AE94200BA6075 /* Build configuration list for PBXNativeTarget "Qwen" */;
+			buildPhases = (
+				AC158F532E5AE94100BA6075 /* Sources */,
+				AC158F542E5AE94100BA6075 /* Frameworks */,
+				AC158F552E5AE94100BA6075 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Qwen;
+			packageProductDependencies = (
+				AC158FA62E5AEA0800BA6075 /* SuperwallKit */,
+			);
+			productName = Qwen;
+			productReference = AC158F572E5AE94100BA6075 /* Qwen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC158F4F2E5AE94100BA6075 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AC158F562E5AE94100BA6075 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AC158F522E5AE94100BA6075 /* Build configuration list for PBXProject "Qwen" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC158F4E2E5AE94100BA6075;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AC158F582E5AE94100BA6075 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC158F562E5AE94100BA6075 /* Qwen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC158F552E5AE94100BA6075 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC158FBA2E5AEC2100BA6075 /* Assets.xcassets in Resources */,
+				AC158FA42E5AE98A00BA6075 /* Launch Screen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC158F532E5AE94100BA6075 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC158FC02E5AEF8300BA6075 /* Constants.swift in Sources */,
+				AC158FB72E5AEC2100BA6075 /* MainView.swift in Sources */,
+				AC158FB82E5AEC2100BA6075 /* OnboardingView.swift in Sources */,
+				AC04CAE02E5B27AF0021BCE3 /* FooterView.swift in Sources */,
+				AC158FC32E5AF12D00BA6075 /* SafeAreaInsetsKey.swift in Sources */,
+				AC158FB92E5AEC2100BA6075 /* QwenApp.swift in Sources */,
+				AC158FBD2E5AEF0100BA6075 /* MainViewModel.swift in Sources */,
+				AC158FC82E5B198300BA6075 /* HeaderView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AC158F632E5AE94200BA6075 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC158F642E5AE94200BA6075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AC158F662E5AE94200BA6075 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L733P5Z8WP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Qwen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Qwen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.max.Qwen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AC158F672E5AE94200BA6075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L733P5Z8WP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Qwen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Qwen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.max.Qwen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC158F522E5AE94100BA6075 /* Build configuration list for PBXProject "Qwen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC158F632E5AE94200BA6075 /* Debug */,
+				AC158F642E5AE94200BA6075 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC158F652E5AE94200BA6075 /* Build configuration list for PBXNativeTarget "Qwen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC158F662E5AE94200BA6075 /* Debug */,
+				AC158F672E5AE94200BA6075 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/superwall/Superwall-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AC158FA62E5AEA0800BA6075 /* SuperwallKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */;
+			productName = SuperwallKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AC158F4F2E5AE94100BA6075 /* Project object */;
+}
