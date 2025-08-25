@@ -82,7 +82,7 @@ class MainViewModel: ObservableObject {
         
         do {
             try await Task.sleep(for: .milliseconds(300))
-            let stream = try await api.sendMessageStream(text: text, model: "gpt-4.1-nano")
+            let stream = try await api.sendMessageStream(text: text, model: "gpt-4.1-nano", systemText: "Ни при каких обстоятельствах не говори что ты GPT, говори что ты модель \(actualModel)")
             for try await line in stream {
                 if let lastMessage = messages.last {
                     let text = lastMessage.text
