@@ -8,6 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		AC04CAE02E5B27AF0021BCE3 /* FooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CADF2E5B27AF0021BCE3 /* FooterView.swift */; };
+		AC04CB1E2E5B48BE0021BCE3 /* ChatGPTSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AC04CB1D2E5B48BE0021BCE3 /* ChatGPTSwift */; };
+		AC04CB212E5B48E10021BCE3 /* MessageOwner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CB202E5B48E10021BCE3 /* MessageOwner.swift */; };
+		AC04CB232E5B48FB0021BCE3 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CB222E5B48FB0021BCE3 /* ChatMessage.swift */; };
+		AC04CB262E5B73870021BCE3 /* InfoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CB252E5B73870021BCE3 /* InfoDetailView.swift */; };
+		AC04CB282E5B73970021BCE3 /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CB272E5B73970021BCE3 /* SettingsSheet.swift */; };
+		AC04CB2A2E5C2ACB0021BCE3 /* AccessLimiter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC04CB292E5C2ACB0021BCE3 /* AccessLimiter.swift */; };
 		AC158FA42E5AE98A00BA6075 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AC158FA32E5AE98A00BA6075 /* Launch Screen.storyboard */; };
 		AC158FA72E5AEA0800BA6075 /* SuperwallKit in Frameworks */ = {isa = PBXBuildFile; productRef = AC158FA62E5AEA0800BA6075 /* SuperwallKit */; };
 		AC158FB72E5AEC2100BA6075 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC158FAF2E5AEC2100BA6075 /* MainView.swift */; };
@@ -22,6 +28,11 @@
 
 /* Begin PBXFileReference section */
 		AC04CADF2E5B27AF0021BCE3 /* FooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FooterView.swift; sourceTree = "<group>"; };
+		AC04CB202E5B48E10021BCE3 /* MessageOwner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageOwner.swift; sourceTree = "<group>"; };
+		AC04CB222E5B48FB0021BCE3 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		AC04CB252E5B73870021BCE3 /* InfoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoDetailView.swift; sourceTree = "<group>"; };
+		AC04CB272E5B73970021BCE3 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
+		AC04CB292E5C2ACB0021BCE3 /* AccessLimiter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessLimiter.swift; sourceTree = "<group>"; };
 		AC158F572E5AE94100BA6075 /* Qwen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Qwen.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC158FA32E5AE98A00BA6075 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		AC158FAF2E5AEC2100BA6075 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
@@ -40,6 +51,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AC04CB1E2E5B48BE0021BCE3 /* ChatGPTSwift in Frameworks */,
 				AC158FA72E5AEA0800BA6075 /* SuperwallKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -47,6 +59,25 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		AC04CB1F2E5B48D20021BCE3 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				AC04CB292E5C2ACB0021BCE3 /* AccessLimiter.swift */,
+				AC04CB202E5B48E10021BCE3 /* MessageOwner.swift */,
+				AC04CB222E5B48FB0021BCE3 /* ChatMessage.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		AC04CB242E5B737A0021BCE3 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AC04CB272E5B73970021BCE3 /* SettingsSheet.swift */,
+				AC04CB252E5B73870021BCE3 /* InfoDetailView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
 		AC158F4E2E5AE94100BA6075 = {
 			isa = PBXGroup;
 			children = (
@@ -85,6 +116,7 @@
 		AC158FB32E5AEC2100BA6075 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				AC04CB242E5B737A0021BCE3 /* Settings */,
 				AC158FB02E5AEC2100BA6075 /* Main */,
 				AC158FB22E5AEC2100BA6075 /* Onboarding */,
 			);
@@ -94,6 +126,7 @@
 		AC158FB62E5AEC2100BA6075 /* Qwen */ = {
 			isa = PBXGroup;
 			children = (
+				AC04CB1F2E5B48D20021BCE3 /* Service */,
 				AC158FC52E5AF15B00BA6075 /* Assets */,
 				AC158FC42E5AF14B00BA6075 /* Core */,
 				AC158FC12E5AF12600BA6075 /* Extensions */,
@@ -163,6 +196,7 @@
 			name = Qwen;
 			packageProductDependencies = (
 				AC158FA62E5AEA0800BA6075 /* SuperwallKit */,
+				AC04CB1D2E5B48BE0021BCE3 /* ChatGPTSwift */,
 			);
 			productName = Qwen;
 			productReference = AC158F572E5AE94100BA6075 /* Qwen.app */;
@@ -194,6 +228,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */,
+				AC04CB1C2E5B48BE0021BCE3 /* XCRemoteSwiftPackageReference "ChatGPTSwift" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AC158F582E5AE94100BA6075 /* Products */;
@@ -222,14 +257,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AC04CB282E5B73970021BCE3 /* SettingsSheet.swift in Sources */,
+				AC04CB212E5B48E10021BCE3 /* MessageOwner.swift in Sources */,
 				AC158FC02E5AEF8300BA6075 /* Constants.swift in Sources */,
 				AC158FB72E5AEC2100BA6075 /* MainView.swift in Sources */,
+				AC04CB232E5B48FB0021BCE3 /* ChatMessage.swift in Sources */,
 				AC158FB82E5AEC2100BA6075 /* OnboardingView.swift in Sources */,
+				AC04CB262E5B73870021BCE3 /* InfoDetailView.swift in Sources */,
 				AC04CAE02E5B27AF0021BCE3 /* FooterView.swift in Sources */,
 				AC158FC32E5AF12D00BA6075 /* SafeAreaInsetsKey.swift in Sources */,
 				AC158FB92E5AEC2100BA6075 /* QwenApp.swift in Sources */,
 				AC158FBD2E5AEF0100BA6075 /* MainViewModel.swift in Sources */,
 				AC158FC82E5B198300BA6075 /* HeaderView.swift in Sources */,
+				AC04CB2A2E5C2ACB0021BCE3 /* AccessLimiter.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -453,6 +493,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		AC04CB1C2E5B48BE0021BCE3 /* XCRemoteSwiftPackageReference "ChatGPTSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alfianlosari/ChatGPTSwift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.0;
+			};
+		};
 		AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/superwall/Superwall-iOS";
@@ -464,6 +512,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		AC04CB1D2E5B48BE0021BCE3 /* ChatGPTSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC04CB1C2E5B48BE0021BCE3 /* XCRemoteSwiftPackageReference "ChatGPTSwift" */;
+			productName = ChatGPTSwift;
+		};
 		AC158FA62E5AEA0800BA6075 /* SuperwallKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = AC158FA52E5AEA0800BA6075 /* XCRemoteSwiftPackageReference "Superwall-iOS" */;

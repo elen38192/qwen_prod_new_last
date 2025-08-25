@@ -8,12 +8,13 @@
 import SwiftUI
 import SuperwallKit
 
-let debugMode: Bool = true
+let debugMode: Bool = false
 
 @main
 struct QwenApp: App {
     
     init() {
+        
        setupSuperwall() // Инициализация при запуске приложения
      }
     
@@ -26,6 +27,6 @@ struct QwenApp: App {
     }
     
     private func setupSuperwall() {
-        Superwall.configure(apiKey: "")
+        Superwall.configure(apiKey: "pk_6WpooQ-YBW-bFfylLINo6")
     }
 }

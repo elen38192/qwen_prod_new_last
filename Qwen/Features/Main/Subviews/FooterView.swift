@@ -9,7 +9,9 @@ import SwiftUI
 
 struct FooterView: View {
     @Environment(\.safeAreaInsets) private var safeAreaInsets
-    @Binding var text: String
+//    @Binding var text: String
+    @Binding var isWaiting: Bool
+    var onPrivacyPolicy: () -> Void
     var onTextSubmit: () -> Void
     
     var body: some View {
@@ -20,7 +22,6 @@ struct FooterView: View {
                     
                 }, label: {
                     RoundedRectangle(cornerRadius: 44/2)
-                    
                         .frame(width: 44, height: 44)
                         .foregroundStyle(Color.white.opacity(0.04))
                         .overlay{
@@ -31,22 +32,31 @@ struct FooterView: View {
                 .padding(12)
                 .contentShape(Rectangle())
                 .buttonStyle(.plain)
+                .hidden()
                 
                 
                 Spacer()
                 
                 Button(action: {
-                    if text.isEmpty { return }
-                    onTextSubmit()
+                 
+                        onTextSubmit()
+                    
                 }, label: {
+                   
                     RoundedRectangle(cornerRadius: 44/2)
                     
                         .frame(width: 44, height: 44)
                         .foregroundStyle(Color("primaryColor"))
                         .overlay{
-                            Image(systemName: "arrow.up")
-                                .foregroundStyle(.white)
+                            if isWaiting {
+                                ProgressView()
+                            }
+                            else {
+                                Image(systemName: "arrow.up")
+                                    .foregroundStyle(.white)
+                            }
                         }
+                    
                 })
                 .padding(12)
                 .contentShape(Rectangle())
@@ -62,6 +72,7 @@ struct FooterView: View {
                     HStack(spacing: 0) {
                         
                         Button(action: {
+                            onPrivacyPolicy()
                         }, label: {
                             Text("Terms of Service").underline()
                         })
@@ -70,6 +81,7 @@ struct FooterView: View {
                         Text(" and have read our ")
                             .foregroundColor(Color(red: 0.93, green: 0.93, blue: 0.93).opacity(0.42))
                         Button(action: {
+                            onPrivacyPolicy()
                         }, label: {
                             Text("Privacy Policy").underline()
                         })

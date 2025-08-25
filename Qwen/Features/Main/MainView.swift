@@ -10,8 +10,9 @@ import SwiftUI
 struct MainView: View {
     
     // MARK: - Properties
-    
-    @State private var messageText: String = ""
+
+    @Environment(\.safeAreaInsets) private var safeAreaInsets
+
     @StateObject private var viewModel = MainViewModel()
     
     // MARK: - Body
@@ -27,13 +28,16 @@ struct MainView: View {
             OnboardingView(onComplete: viewModel.completeOnboarding)
                 .interactiveDismissDisabled(true)
         }
+        .sheet(isPresented: $viewModel.isShowingSettings) {
+            SettingsSheet()
+        }
     }
     
     // MARK: - Subviews
     
     private var mainContent: some View {
         VStack(spacing: 0) {
-            HeaderView(onNewChat: onNewChat)
+            headerView
             
             Spacer()
             
@@ -75,7 +79,7 @@ struct MainView: View {
             ScrollView {
                 LazyVStack(spacing: 12) {
                     ForEach(viewModel.messages.indices, id: \.self) { index in
-                        MessageBubble(text: viewModel.messages[index], isFirst: index == 0)
+                        MessageBubble(chatMessage: viewModel.messages[index], isFirst: index == 0)
                             .id(index)
                     }
                     
@@ -106,7 +110,7 @@ struct MainView: View {
         VStack(spacing: 0) {
             messageTextField
             
-            FooterView(text: $messageText, onTextSubmit: submitMessage)
+            FooterView(isWaiting: $viewModel.isWaitForResponse, onPrivacyPolicy: onSettingsTapped, onTextSubmit: submitMessage)
         }
         .frame(maxWidth: .infinity)
         .frame(minHeight: 200)
@@ -115,7 +119,7 @@ struct MainView: View {
     }
     
     private var messageTextField: some View {
-        TextField("How can i help you today?", text: $messageText, axis: .vertical)
+        TextField("How can I help you today?", text: $viewModel.messageText, axis: .vertical)
             .foregroundColor(.white)
             .lineLimit(3)
             .padding(.vertical, 16)
@@ -133,6 +137,66 @@ struct MainView: View {
                 .foregroundColor(.white.opacity(0.1))
         }
     }
+    
+    private var headerView: some View {
+
+                HStack{
+                    Button(action: {
+                        onNewChat()
+                    }, label: {
+                        Image("newChatIcon")
+                            .resizable()
+                            .frame(width: 20, height: 20)
+                    })
+                    .padding()
+                    .padding(.leading, 30)
+                    .frame(width: 40, height: 40)
+                    .contentShape(Rectangle())
+                    
+                    Spacer()
+                    
+                    Menu {
+                        ForEach(viewModel.allModels, id: \.self) { model in
+                            Button(model) {
+                                viewModel.actualModel = model
+                                // Дополнительные действия при выборе модели
+                            }
+                        }
+                    } label: {
+                        RoundedRectangle(cornerRadius: 12)
+                            .frame(width: 189, height: 44)
+                            .foregroundColor(.white.opacity(0.04))
+                            .overlay {
+                                HStack {
+                                    Text(viewModel.actualModel)
+                                        .lineLimit(1)
+                                    Image(systemName: "chevron.down")
+                                }
+                                .padding()
+                            }
+                    }
+                    .buttonStyle(.plain)
+                    
+                    Spacer()
+                    
+                    Button(action: {
+                        onSettingsTapped()
+                    }, label: {
+                        Image(systemName: "gearshape")
+                            .resizable()
+                            .frame(width: 20, height: 20)
+                    })
+                    .padding()
+                    .padding(.trailing, 30)
+                    .frame(width: 40, height: 40)
+                    .contentShape(Rectangle())
+                    .buttonStyle(.plain)
+                    
+                }
+                .padding(.top, safeAreaInsets.top)
+            }
+        
+    
     
     private var messageInputBackground: some View {
         Color(red: 0.17, green: 0.17, blue: 0.19)
@@ -153,19 +217,25 @@ struct MainView: View {
     }
     
     // MARK: - Methods
-    
     private func onNewChat() {
+        if viewModel.isWaitForResponse { return }
         withAnimation(.smooth(duration: 0.2)){
             viewModel.messages.removeAll()
-            messageText = ""
+            viewModel.messageText = ""
         }
     }
     
     private func submitMessage() {
-        guard !messageText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
-        
-        viewModel.messages.append(messageText)
-        messageText = ""
+        if viewModel.messageText.isEmpty { return }
+        hideKeyboard()
+        print("test2")
+        Task{
+            await viewModel.sendMessage()
+        }
+    }
+    
+    private func onSettingsTapped() {
+        viewModel.isShowingSettings.toggle()
     }
     
     private func scrollToBottom(proxy: ScrollViewProxy) {
@@ -187,20 +257,40 @@ struct MainView: View {
 // MARK: - Supporting Views
 
 struct MessageBubble: View {
-    let text: String
+    let chatMessage: ChatMessage
     let isFirst: Bool
     
     var body: some View {
         HStack {
-            Spacer()
-            Text(text)
-                .padding()
-                .background {
-                    RoundedRectangle(cornerRadius: 12)
-                        .fill(Color.white.opacity(0.04))
+            if chatMessage.owner == .user {Spacer()}
+            VStack{
+                if chatMessage.owner == .assistant {
+                    HStack{
+                        Text(chatMessage.model ?? "")
+                            .foregroundStyle(.secondary)
+                        Spacer()
+                    }
+                    .padding(.bottom)
+                    .padding(.leading, 3)
                 }
-                .padding(.top, isFirst ? 16 : 0)
-        }.padding(.horizontal)
+                HStack{
+                    Text(chatMessage.text)
+                        .textSelection(.enabled)
+                        .padding(chatMessage.owner == .user ? 12 : 0)
+                        .background {
+                            if chatMessage.owner == .user {  RoundedRectangle(cornerRadius: 12)
+                                .fill(Color.white.opacity(0.04))}
+                        }
+                        .padding(.top, isFirst ? 16 : 0)
+                    if chatMessage.owner == .assistant {Spacer()}
+                }
+            }
+            .padding(5)
+            if chatMessage.owner == .assistant {Spacer()}
+        }
+        .padding(.horizontal)
+        .padding(.trailing, chatMessage.owner == .user ? 0 : 16)
+        .padding(.leading, chatMessage.owner == .assistant ? 0 : 16)
     }
 }
 
